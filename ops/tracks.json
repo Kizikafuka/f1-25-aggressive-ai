@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "ops": [
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/abu_dhabi/wep/abu_dhabi_common.erp",
+      "resource": "eaid://environment_package/tracks/abu_dhabi/ai/abu_dhabi_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/abu_dhabi/abu_dhabi_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/abu_dhabi/wep/abu_dhabi_common.erp",
+      "resource": "eaid://environment_package/tracks/abu_dhabi/ai/abu_dhabi_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/abu_dhabi/abu_dhabi_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/abu_dhabi/wep/abu_dhabi_common.erp",
+      "resource": "eaid://environment_package/tracks/abu_dhabi/track_space_data/abu_dhabi_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/abu_dhabi/abu_dhabi_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/austria/wep/austria_common.erp",
+      "resource": "eaid://environment_package/tracks/austria/ai/austria_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/austria/austria_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/austria/wep/austria_common.erp",
+      "resource": "eaid://environment_package/tracks/austria/ai/austria_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/austria/austria_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/austria/wep/austria_common.erp",
+      "resource": "eaid://environment_package/tracks/austria/track_space_data/austria_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/austria/austria_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/austria_reverse/wep/austria_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/austria_reverse/ai/austria_reverse_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/austria_reverse/austria_reverse_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/austria_reverse/wep/austria_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/austria_reverse/ai/austria_reverse_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/austria_reverse/austria_reverse_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/austria_reverse/wep/austria_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/austria_reverse/track_space_data/austria_reverse_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/austria_reverse/austria_reverse_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/bahrain/wep/bahrain_common.erp",
+      "resource": "eaid://environment_package/tracks/bahrain/ai/bahrain_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/bahrain/bahrain_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/bahrain/wep/bahrain_common.erp",
+      "resource": "eaid://environment_package/tracks/bahrain/ai/bahrain_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/bahrain/bahrain_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/bahrain/wep/bahrain_common.erp",
+      "resource": "eaid://environment_package/tracks/bahrain/track_space_data/bahrain_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/bahrain/bahrain_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/baku/wep/baku_common.erp",
+      "resource": "eaid://environment_package/tracks/baku/ai/baku_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/baku/baku_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/baku/wep/baku_common.erp",
+      "resource": "eaid://environment_package/tracks/baku/ai/baku_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/baku/baku_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/baku/wep/baku_common.erp",
+      "resource": "eaid://environment_package/tracks/baku/track_space_data/baku_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/baku/baku_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/brazil/wep/brazil_common.erp",
+      "resource": "eaid://environment_package/tracks/brazil/ai/brazil_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/brazil/brazil_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/brazil/wep/brazil_common.erp",
+      "resource": "eaid://environment_package/tracks/brazil/ai/brazil_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/brazil/brazil_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/brazil/wep/brazil_common.erp",
+      "resource": "eaid://environment_package/tracks/brazil/track_space_data/brazil_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/brazil/brazil_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/catalunya/wep/catalunya_common.erp",
+      "resource": "eaid://environment_package/tracks/catalunya/ai/catalunya_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/catalunya/catalunya_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/catalunya/wep/catalunya_common.erp",
+      "resource": "eaid://environment_package/tracks/catalunya/ai/catalunya_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/catalunya/catalunya_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/catalunya/wep/catalunya_common.erp",
+      "resource": "eaid://environment_package/tracks/catalunya/track_space_data/catalunya_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/catalunya/catalunya_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/hungaroring/wep/hungaroring_common.erp",
+      "resource": "eaid://environment_package/tracks/hungaroring/ai/hungaroring_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/hungaroring/hungaroring_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/hungaroring/wep/hungaroring_common.erp",
+      "resource": "eaid://environment_package/tracks/hungaroring/ai/hungaroring_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/hungaroring/hungaroring_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/hungaroring/wep/hungaroring_common.erp",
+      "resource": "eaid://environment_package/tracks/hungaroring/track_space_data/hungaroring_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/hungaroring/hungaroring_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/imola/wep/imola_common.erp",
+      "resource": "eaid://environment_package/tracks/imola/ai/imola_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/imola/imola_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/imola/wep/imola_common.erp",
+      "resource": "eaid://environment_package/tracks/imola/ai/imola_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/imola/imola_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/imola/wep/imola_common.erp",
+      "resource": "eaid://environment_package/tracks/imola/track_space_data/imola_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/imola/imola_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/jeddah/wep/jeddah_common.erp",
+      "resource": "eaid://environment_package/tracks/jeddah/ai/jeddah_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/jeddah/jeddah_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/jeddah/wep/jeddah_common.erp",
+      "resource": "eaid://environment_package/tracks/jeddah/ai/jeddah_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/jeddah/jeddah_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/jeddah/wep/jeddah_common.erp",
+      "resource": "eaid://environment_package/tracks/jeddah/track_space_data/jeddah_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/jeddah/jeddah_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/las_vegas/wep/las_vegas_common.erp",
+      "resource": "eaid://environment_package/tracks/las_vegas/ai/las_vegas_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/las_vegas/las_vegas_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/las_vegas/wep/las_vegas_common.erp",
+      "resource": "eaid://environment_package/tracks/las_vegas/ai/las_vegas_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/las_vegas/las_vegas_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/las_vegas/wep/las_vegas_common.erp",
+      "resource": "eaid://environment_package/tracks/las_vegas/track_space_data/las_vegas_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/las_vegas/las_vegas_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/losail/wep/losail_common.erp",
+      "resource": "eaid://environment_package/tracks/losail/ai/losail_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/losail/losail_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/losail/wep/losail_common.erp",
+      "resource": "eaid://environment_package/tracks/losail/ai/losail_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/losail/losail_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/losail/wep/losail_common.erp",
+      "resource": "eaid://environment_package/tracks/losail/track_space_data/losail_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/losail/losail_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/madrid/wep/madrid_common.erp",
+      "resource": "eaid://environment_package/tracks/madrid/ai/madrid_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/madrid/madrid_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/madrid/wep/madrid_common.erp",
+      "resource": "eaid://environment_package/tracks/madrid/ai/madrid_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/madrid/madrid_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/madrid/wep/madrid_common.erp",
+      "resource": "eaid://environment_package/tracks/madrid/track_space_data/madrid_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/madrid/madrid_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/melbourne/wep/melbourne_common.erp",
+      "resource": "eaid://environment_package/tracks/melbourne/ai/melbourne_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/melbourne/melbourne_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/melbourne/wep/melbourne_common.erp",
+      "resource": "eaid://environment_package/tracks/melbourne/ai/melbourne_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/melbourne/melbourne_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/melbourne/wep/melbourne_common.erp",
+      "resource": "eaid://environment_package/tracks/melbourne/track_space_data/melbourne_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/melbourne/melbourne_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/mexico/wep/mexico_common.erp",
+      "resource": "eaid://environment_package/tracks/mexico/ai/mexico_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/mexico/mexico_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/mexico/wep/mexico_common.erp",
+      "resource": "eaid://environment_package/tracks/mexico/ai/mexico_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/mexico/mexico_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/mexico/wep/mexico_common.erp",
+      "resource": "eaid://environment_package/tracks/mexico/track_space_data/mexico_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/mexico/mexico_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/miami/wep/miami_common.erp",
+      "resource": "eaid://environment_package/tracks/miami/ai/miami_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/miami/miami_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/miami/wep/miami_common.erp",
+      "resource": "eaid://environment_package/tracks/miami/ai/miami_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/miami/miami_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/miami/wep/miami_common.erp",
+      "resource": "eaid://environment_package/tracks/miami/track_space_data/miami_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/miami/miami_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/monaco/wep/monaco_common.erp",
+      "resource": "eaid://environment_package/tracks/monaco/ai/monaco_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/monaco/monaco_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/monaco/wep/monaco_common.erp",
+      "resource": "eaid://environment_package/tracks/monaco/ai/monaco_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/monaco/monaco_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/monaco/wep/monaco_common.erp",
+      "resource": "eaid://environment_package/tracks/monaco/track_space_data/monaco_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/monaco/monaco_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/montreal/wep/montreal_common.erp",
+      "resource": "eaid://environment_package/tracks/montreal/ai/montreal_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/montreal/montreal_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/montreal/wep/montreal_common.erp",
+      "resource": "eaid://environment_package/tracks/montreal/ai/montreal_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/montreal/montreal_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/montreal/wep/montreal_common.erp",
+      "resource": "eaid://environment_package/tracks/montreal/track_space_data/montreal_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/montreal/montreal_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/monza/wep/monza_common.erp",
+      "resource": "eaid://environment_package/tracks/monza/ai/monza_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/monza/monza_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/monza/wep/monza_common.erp",
+      "resource": "eaid://environment_package/tracks/monza/ai/monza_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/monza/monza_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/monza/wep/monza_common.erp",
+      "resource": "eaid://environment_package/tracks/monza/track_space_data/monza_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/monza/monza_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/shanghai/wep/shanghai_common.erp",
+      "resource": "eaid://environment_package/tracks/shanghai/ai/shanghai_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/shanghai/shanghai_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/shanghai/wep/shanghai_common.erp",
+      "resource": "eaid://environment_package/tracks/shanghai/ai/shanghai_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/shanghai/shanghai_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/shanghai/wep/shanghai_common.erp",
+      "resource": "eaid://environment_package/tracks/shanghai/track_space_data/shanghai_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/shanghai/shanghai_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/silverstone/wep/silverstone_common.erp",
+      "resource": "eaid://environment_package/tracks/silverstone/ai/silverstone_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/silverstone/silverstone_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/silverstone/wep/silverstone_common.erp",
+      "resource": "eaid://environment_package/tracks/silverstone/ai/silverstone_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/silverstone/silverstone_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/silverstone/wep/silverstone_common.erp",
+      "resource": "eaid://environment_package/tracks/silverstone/track_space_data/silverstone_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/silverstone/silverstone_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/silverstone_reverse/wep/silverstone_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/silverstone_reverse/ai/silverstone_reverse_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/silverstone_reverse/silverstone_reverse_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/silverstone_reverse/wep/silverstone_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/silverstone_reverse/ai/silverstone_reverse_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/silverstone_reverse/silverstone_reverse_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/silverstone_reverse/wep/silverstone_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/silverstone_reverse/track_space_data/silverstone_reverse_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/silverstone_reverse/silverstone_reverse_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/singapore/wep/singapore_common.erp",
+      "resource": "eaid://environment_package/tracks/singapore/ai/singapore_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/singapore/singapore_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/singapore/wep/singapore_common.erp",
+      "resource": "eaid://environment_package/tracks/singapore/ai/singapore_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/singapore/singapore_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/singapore/wep/singapore_common.erp",
+      "resource": "eaid://environment_package/tracks/singapore/track_space_data/singapore_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/singapore/singapore_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/spa_francorchamps/wep/spa_francorchamps_common.erp",
+      "resource": "eaid://environment_package/tracks/spa_francorchamps/ai/spa_francorchamps_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/spa_francorchamps/spa_francorchamps_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/spa_francorchamps/wep/spa_francorchamps_common.erp",
+      "resource": "eaid://environment_package/tracks/spa_francorchamps/ai/spa_francorchamps_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/spa_francorchamps/spa_francorchamps_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/spa_francorchamps/wep/spa_francorchamps_common.erp",
+      "resource": "eaid://environment_package/tracks/spa_francorchamps/track_space_data/spa_francorchamps_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/spa_francorchamps/spa_francorchamps_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/suzuka/wep/suzuka_common.erp",
+      "resource": "eaid://environment_package/tracks/suzuka/ai/suzuka_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/suzuka/suzuka_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/suzuka/wep/suzuka_common.erp",
+      "resource": "eaid://environment_package/tracks/suzuka/ai/suzuka_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/suzuka/suzuka_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/suzuka/wep/suzuka_common.erp",
+      "resource": "eaid://environment_package/tracks/suzuka/track_space_data/suzuka_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/suzuka/suzuka_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/texas/wep/texas_common.erp",
+      "resource": "eaid://environment_package/tracks/texas/ai/texas_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/texas/texas_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/texas/wep/texas_common.erp",
+      "resource": "eaid://environment_package/tracks/texas/ai/texas_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/texas/texas_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/texas/wep/texas_common.erp",
+      "resource": "eaid://environment_package/tracks/texas/track_space_data/texas_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/texas/texas_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/zandvoort/wep/zandvoort_common.erp",
+      "resource": "eaid://environment_package/tracks/zandvoort/ai/zandvoort_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/zandvoort/zandvoort_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/zandvoort/wep/zandvoort_common.erp",
+      "resource": "eaid://environment_package/tracks/zandvoort/ai/zandvoort_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/zandvoort/zandvoort_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/zandvoort/wep/zandvoort_common.erp",
+      "resource": "eaid://environment_package/tracks/zandvoort/track_space_data/zandvoort_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/zandvoort/zandvoort_common.trackmarkup"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/zandvoort_reverse/wep/zandvoort_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/zandvoort_reverse/ai/zandvoort_reverse_ai_track.aispline",
+      "fragment": 0,
+      "source": "tracks/zandvoort_reverse/zandvoort_reverse_ai_track.aispline"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/zandvoort_reverse/wep/zandvoort_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/zandvoort_reverse/ai/zandvoort_reverse_ai_track.aispline",
+      "fragment": 1,
+      "source": "tracks/zandvoort_reverse/zandvoort_reverse_ai_track.tsmd"
+    },
+    {
+      "op": "replace-resource",
+      "erp": "2025_asset_groups/environment_package/tracks/zandvoort_reverse/wep/zandvoort_reverse_common.erp",
+      "resource": "eaid://environment_package/tracks/zandvoort_reverse/track_space_data/zandvoort_reverse_common.trackmarkup",
+      "fragment": 0,
+      "source": "tracks/zandvoort_reverse/zandvoort_reverse_common.trackmarkup"
+    }
+  ]
+}

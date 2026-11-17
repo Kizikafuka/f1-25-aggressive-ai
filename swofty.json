@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "kizi.f1-25-more-aggresive-ai-2",
+  "name": "F1 25 + 26 Aggressive AI",
+  "version": "3.0.2",
+  "author": "Kizi",
+  "description": "AI cars that use the whole track and race hard and close, with racing limits tuned so the field stays aggressive without every lap turning into a demolition derby. Racing line and track markup for all 28 tracks.",
+  "kind": [
+    "erp"
+  ],
+  "compat": {
+    "game": "f1_25",
+    "launcher": ">=1.5.3"
+  },
+  "operations": {
+    "erp": [
+      "ops/tracks.json"
+    ]
+  },
+  "category": "ai",
+  "icon": "icon.png"
+}
