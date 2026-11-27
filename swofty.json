@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "kizi.f1-25-more-aggresive-ai-2",
   "name": "F1 25 + 26 Aggressive AI",
-  "version": "3.0.2",
+  "version": "3.1.0",
   "author": "Kizi",
   "description": "AI cars that use the whole track and race hard and close, with racing limits tuned so the field stays aggressive without every lap turning into a demolition derby. Racing line and track markup for all 28 tracks.",
   "kind": [
@@ -18,5 +18,15 @@
     ]
   },
   "category": "ai",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "options": [
+    {
+      "id": "street_circuits",
+      "type": "toggle",
+      "label": "Street circuits",
+      "default": true,
+      "binds": "db",
+      "description": "Use these AI lines on Baku, Monaco, Singapore, Jeddah and Las Vegas. Off: those tracks keep the game's own AI."
+    }
+  ]
 }

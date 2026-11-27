@@ -1,4 +1,4 @@
-F1 25 + 26 Aggressive AI 3.0.2
+F1 25 + 26 Aggressive AI 3.1.0
 by kizi
 
 A Track Pack exported from F1 Track Editor as an addon for the Swofty launcher.

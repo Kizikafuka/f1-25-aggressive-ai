@@ -90,21 +90,30 @@
       "erp": "2025_asset_groups/environment_package/tracks/baku/wep/baku_common.erp",
       "resource": "eaid://environment_package/tracks/baku/ai/baku_ai_track.aispline",
       "fragment": 0,
-      "source": "tracks/baku/baku_ai_track.aispline"
+      "source": "tracks/baku/baku_ai_track.aispline",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/baku/wep/baku_common.erp",
       "resource": "eaid://environment_package/tracks/baku/ai/baku_ai_track.aispline",
       "fragment": 1,
-      "source": "tracks/baku/baku_ai_track.tsmd"
+      "source": "tracks/baku/baku_ai_track.tsmd",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/baku/wep/baku_common.erp",
       "resource": "eaid://environment_package/tracks/baku/track_space_data/baku_common.trackmarkup",
       "fragment": 0,
-      "source": "tracks/baku/baku_common.trackmarkup"
+      "source": "tracks/baku/baku_common.trackmarkup",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
@@ -195,42 +204,60 @@
       "erp": "2025_asset_groups/environment_package/tracks/jeddah/wep/jeddah_common.erp",
       "resource": "eaid://environment_package/tracks/jeddah/ai/jeddah_ai_track.aispline",
       "fragment": 0,
-      "source": "tracks/jeddah/jeddah_ai_track.aispline"
+      "source": "tracks/jeddah/jeddah_ai_track.aispline",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/jeddah/wep/jeddah_common.erp",
       "resource": "eaid://environment_package/tracks/jeddah/ai/jeddah_ai_track.aispline",
       "fragment": 1,
-      "source": "tracks/jeddah/jeddah_ai_track.tsmd"
+      "source": "tracks/jeddah/jeddah_ai_track.tsmd",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/jeddah/wep/jeddah_common.erp",
       "resource": "eaid://environment_package/tracks/jeddah/track_space_data/jeddah_common.trackmarkup",
       "fragment": 0,
-      "source": "tracks/jeddah/jeddah_common.trackmarkup"
+      "source": "tracks/jeddah/jeddah_common.trackmarkup",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/las_vegas/wep/las_vegas_common.erp",
       "resource": "eaid://environment_package/tracks/las_vegas/ai/las_vegas_ai_track.aispline",
       "fragment": 0,
-      "source": "tracks/las_vegas/las_vegas_ai_track.aispline"
+      "source": "tracks/las_vegas/las_vegas_ai_track.aispline",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/las_vegas/wep/las_vegas_common.erp",
       "resource": "eaid://environment_package/tracks/las_vegas/ai/las_vegas_ai_track.aispline",
       "fragment": 1,
-      "source": "tracks/las_vegas/las_vegas_ai_track.tsmd"
+      "source": "tracks/las_vegas/las_vegas_ai_track.tsmd",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/las_vegas/wep/las_vegas_common.erp",
       "resource": "eaid://environment_package/tracks/las_vegas/track_space_data/las_vegas_common.trackmarkup",
       "fragment": 0,
-      "source": "tracks/las_vegas/las_vegas_common.trackmarkup"
+      "source": "tracks/las_vegas/las_vegas_common.trackmarkup",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
@@ -342,21 +369,30 @@
       "erp": "2025_asset_groups/environment_package/tracks/monaco/wep/monaco_common.erp",
       "resource": "eaid://environment_package/tracks/monaco/ai/monaco_ai_track.aispline",
       "fragment": 0,
-      "source": "tracks/monaco/monaco_ai_track.aispline"
+      "source": "tracks/monaco/monaco_ai_track.aispline",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/monaco/wep/monaco_common.erp",
       "resource": "eaid://environment_package/tracks/monaco/ai/monaco_ai_track.aispline",
       "fragment": 1,
-      "source": "tracks/monaco/monaco_ai_track.tsmd"
+      "source": "tracks/monaco/monaco_ai_track.tsmd",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/monaco/wep/monaco_common.erp",
       "resource": "eaid://environment_package/tracks/monaco/track_space_data/monaco_common.trackmarkup",
       "fragment": 0,
-      "source": "tracks/monaco/monaco_common.trackmarkup"
+      "source": "tracks/monaco/monaco_common.trackmarkup",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
@@ -468,21 +504,30 @@
       "erp": "2025_asset_groups/environment_package/tracks/singapore/wep/singapore_common.erp",
       "resource": "eaid://environment_package/tracks/singapore/ai/singapore_ai_track.aispline",
       "fragment": 0,
-      "source": "tracks/singapore/singapore_ai_track.aispline"
+      "source": "tracks/singapore/singapore_ai_track.aispline",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/singapore/wep/singapore_common.erp",
       "resource": "eaid://environment_package/tracks/singapore/ai/singapore_ai_track.aispline",
       "fragment": 1,
-      "source": "tracks/singapore/singapore_ai_track.tsmd"
+      "source": "tracks/singapore/singapore_ai_track.tsmd",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",
       "erp": "2025_asset_groups/environment_package/tracks/singapore/wep/singapore_common.erp",
       "resource": "eaid://environment_package/tracks/singapore/track_space_data/singapore_common.trackmarkup",
       "fragment": 0,
-      "source": "tracks/singapore/singapore_common.trackmarkup"
+      "source": "tracks/singapore/singapore_common.trackmarkup",
+      "when": {
+        "street_circuits": true
+      }
     },
     {
       "op": "replace-resource",

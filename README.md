@@ -7,6 +7,7 @@ without turning every lap into a demolition derby.
 
 - Replaces the **AI racing line (`.aispline`)** and **track markup** on all **28 tracks / layouts**.
 - AI drivers commit to overtakes and defend positions more.
+- Option **Street circuits** (on by default): turn it off to keep the game's own AI lines on Baku, Monaco, Singapore, Jeddah and Las Vegas.
 - Made for every car, season and class on those tracks, including the Classic Seasons addons.
 
 ## About the Alternate version
@@ -37,7 +38,7 @@ Spa-Francorchamps, Suzuka, Texas, Zandvoort (+ reverse).
 | | |
 |---|---|
 | ID | `kizi.f1-25-more-aggresive-ai-2` |
-| Version | 3.0.2 |
+| Version | 3.1.0 |
 | Author | kizi |
 | Game | F1 25 |
 | Category | AI |
